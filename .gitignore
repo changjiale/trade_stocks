@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# 数据与回测产物（体积大、可重新生成，不入库）
+data/
+data_raw/
+output/
+reports/
+*.parquet
+*.h5
+*.csv
+
+# 密钥与本地配置
+.env
+*.local.toml
+.secrets/
+
+# IDE
+.idea/
+.vscode/
